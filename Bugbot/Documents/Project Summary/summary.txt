@@ -1,0 +1,46 @@
+BUGBOT — Smart Local AI Debugging Assistant
+Project Summary
+
+BUGBOT is an intelligent desktop application designed to help developers quickly analyze, understand, and resolve software bugs and errors. Built with a modern tech stack combining WPF for a responsive and user-friendly Windows desktop interface, and a Python backend running local large language models (LLMs), BUGBOT processes error messages, stack traces, and logs to provide actionable debugging insights—without requiring internet connectivity or reliance on cloud services.
+
+By leveraging local LLMs, BUGBOT ensures faster response times, enhanced privacy, and full control over your debugging data. Developers interact with a clean, intuitive UI to paste or upload error information. BUGBOT then uses custom-crafted prompts to the LLM to generate detailed analyses, likely causes, suggested fixes, and links to relevant documentation or resources.
+
+Key Features
+
+Local LLM Integration: Runs powerful language models locally to analyze developer inputs, ensuring data privacy and offline functionality.
+
+Multi-language Support: Optimized for C#/.NET exceptions but flexible enough to handle various languages and error formats.
+
+Error & Stack Trace Parsing: Intelligent extraction of key information from complex logs and stack traces.
+
+Actionable Suggestions: Provides likely causes and clear, step-by-step fixes to speed up debugging.
+
+Documentation Linking: Automatically surfaces official docs, common GitHub issues, or FAQs relevant to the error.
+
+Extensible Architecture: Designed to integrate with GitHub API for automatic issue creation and future enhancements.
+
+User-Friendly WPF UI: Smooth, native Windows experience for easy error input and result display.
+
+Use Cases
+
+Developer Debugging Assistant:
+A developer encountering a cryptic runtime error pastes the stack trace into BUGBOT. The app returns a concise analysis explaining the root cause, suggests code fixes, and links to official Microsoft docs — dramatically reducing the time spent diagnosing bugs.
+
+QA & Testing Support:
+QA engineers can feed in crash logs collected from testing environments. BUGBOT analyzes the logs and helps classify errors quickly, improving bug triage efficiency.
+
+Offline Development Environments:
+Teams working in secure or restricted networks can use BUGBOT to get AI-powered debugging help without exposing sensitive code or data to cloud servers.
+
+Learning and Training Tool:
+Junior developers or students can paste error messages and learn from the detailed explanations and documentation links BUGBOT provides, accelerating their learning curve.
+
+Why BUGBOT?
+
+Privacy-first: No sensitive logs leave your machine.
+
+Speed: Instantaneous local responses vs. cloud latency.
+
+Developer-centric: Tailored to handle the complexities of real-world debugging.
+
+Extensible: Easy to add new language support, integrate with IDEs, or connect to version control systems.

@@ -1,0 +1,74 @@
+BUGBOT — Technical Architecture Overview
+1. Frontend: WPF Application (C#)
+
+User Interface:
+
+Text input area for pasting error messages, stack traces, or logs
+
+“Analyze” button to send data to backend
+
+Results panel to display AI-generated explanations, fixes, and resource links
+
+Optional GitHub integration UI for automatic issue creation
+
+Communication:
+
+Sends HTTP requests (e.g., POST) to the Python backend API
+
+Handles responses asynchronously for smooth UX
+
+2. Backend: Python FastAPI Server
+
+API Endpoint(s):
+
+/analyze-error: Accepts error text, calls local LLM with crafted prompts
+
+/create-issue (optional): Creates GitHub issues with error summaries and labels
+
+LLM Integration:
+
+Loads and runs local large language models (e.g., GPT-J, LLaMA, or others) via Python frameworks (e.g., Hugging Face Transformers, LangChain)
+
+Implements prompt engineering to guide the LLM for accurate debugging insights
+
+Processing Pipeline:
+
+Receives raw error input from frontend
+
+Preprocesses input if needed (cleaning, parsing)
+
+Constructs prompt using templates and input
+
+Sends prompt to LLM for completion
+
+Parses and formats the LLM’s response into structured output
+
+Returns the response to frontend
+
+3. Local LLM Models
+
+Model Hosting:
+
+Runs on local machine (GPU preferred for speed)
+
+Open source or custom fine-tuned LLM optimized for developer/debugging domain
+
+Advantages:
+
+Data privacy and offline usage
+
+Control over model versions and customization
+
+4. Optional: GitHub Integration
+
+Functionality:
+
+Authenticates via OAuth or Personal Access Token
+
+Automatically creates detailed GitHub issues from analysis
+
+Adds labels like “bug,” “needs review,” or language-specific tags
+
+Benefits:
+
+Seamless bug tracking and team collaboration
